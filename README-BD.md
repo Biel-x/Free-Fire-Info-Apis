@@ -5,6 +5,8 @@
 
 This API provides access to a variety of information about players, guilds, and other data from the game Free Fire.
 
+**Base URL:** `https://api-info.ffapi.cloud`
+
 **Supported Regions:** BR (Brazil), SG (Singapore/SEA), IND (India), BD (Bangladesh), and others.
 
 ## Endpoints
