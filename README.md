@@ -1,4 +1,4 @@
-> [!NOTE]
+1650614996> [!NOTE]
 > This is an English translation of the original Brazilian Portuguese documentation. Some terms may not be perfectly translated.
 
 # Free Fire Info API Documentation
